@@ -1,0 +1,29 @@
+{
+  "title": "All-Sky Gaia DR4 `ap_chem` Heavy s-Process Audit and Barium/CH White-Dwarf Binary Census: The 11.16-Million Null-Raw Calibrated Architecture, the 53.5x Faint-Star Cerium Malmquist Bias, the 99.97% Hot-F-Star Phantom Zirconium Trap, and De-Biased Bright Ba/CH White-Dwarf Binaries (AS-024)",
+  "upload_type": "dataset",
+  "description": "Open-data reproducibility archive for Space Dealer Astronomy Study AS-024 (Slop Dealer Research Institute, Perth, WA, Australia). Heavy slow neutron-capture (s-process) elements such as Cerium (Ce), Zirconium (Zr), Neodymium (Nd), and Strontium (Sr) are forged inside evolved asymptotic giant branch (AGB) stars and dumped via stellar winds onto binary companions. After the AGB donor dies and collapses into a faint white dwarf, the surviving polluted companion becomes a \"Barium star\" (or metal-poor \"CH / CEMP-s star\") orbiting a dark white-dwarf remnant. With Gaia Data Release 4 releasing gaiadr4.apchem chemical abundances alongside 66-month two-body orbits (gaiadr4.nsstwobodyorbit) and direct dynamical companion masses (gaiadr4.nssmasses), it is tempting to query [Ce/Fe] >= +0.50 or [Zr/Fe] >= +0.85 directly to assemble all-sky Barium-star or Thorne-Zytkow Object (TZO) catalogs. Our live Day-4 audit reveals why naive queries of gaiadr4.apchem catastrophically fail, and shows how to rescue the true astrophysics beneath them. First, across 9 audited elements, 11,155,903 calibrated gspspeccalib rows have completely empty (NULL) raw gspspec and line-count columns (82.1% of Cerium, 91.1% of Zirconium, 96.2% of Strontium), corresponding with 100.000% exactness to quality flag '99'. Second, as stars get fainter (G = 9 to 13.5) and RVS signal-to-noise drops, weak-line detection Malmquist bias pushes median calibrated [Ce/Fe] upward by +0.643 dex, inflating apparent [Ce/Fe] >= +0.50 rates by 53.5x (0.78% to 41.76%) and drowning out genuine Barium-giant orbital circularization. Third, 99.97% (3,665 /. Full interactive paper and figures: https://slopdealer.com/research/papers/as-024/",
+  "creators": [
+    {
+      "name": "Russell, Sean",
+      "affiliation": "Space Dealer, Slop Dealer Research Institute (Perth, WA, Australia)"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "Gaia DR4",
+    "astronomy",
+    "open data",
+    "Space Dealer",
+    "white dwarfs",
+    "stellar abundances",
+    "barium stars",
+    "catalog systematics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://slopdealer.com/research/papers/as-024/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
