@@ -1,0 +1,18 @@
+# Space Dealer AS-024: All-Sky Gaia DR4 `ap_chem` Heavy s-Process Audit and Barium/CH White-Dwarf Binary Census
+
+**Author:** Sean Russell (Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia)  
+**Published:** 2026-12-07  
+**Paper:** https://slopdealer.com/research/papers/as-024/
+
+## Key Findings
+
+1. **The 11.16-Million Null-Raw Calibrated Abundance Architecture in `gaiadr4.ap_chem`:** Across `9` audited elements (`Mg, Ca, Si, Ti, Nd, Ce, Sm, Zr, Sr`), `11,155,903` published `*_gspspec_calib` rows have `NULL` uncalibrated `*_gspspec` and `*_gspspec_nlines` columns (`38.9%` for `Mg`, `55.1%` for `Ca`, `81.7%` for `Nd`, `82.1%` for `Ce` [`1,209,685/1,474,054`; `95.8%` of `[Ce/Fe]_calib >= +0.50`], `91.1%` for `Zr`, and `96.2%` for `Sr`). Across `42,671` audited Cerium binaries, `cefe_gspspec_nlines IS NULL` exhibits an exact `100.000%` bijection with `flags_gspspec[38:40] == '99'`.
+2. **The `53.5x` Faint-Star Cerium Malmquist Bias (`+0.643 dex` Drift):** Across `44,748` unbiased all-sky `gaiadr4.ap_chem` stars (`15,000` `Ce`, `15,000` `Zr`, `14,748` `Nd`), median `[Ce/Fe]_calib` shifts monotonically by `+0.643 dex` (`-0.217` at `G < 9.5` to `+0.426` at `G = 12.5-13.5`; `+0.723 dex` in giants), inflating `[Ce/Fe]_calib >= +0.50` by `53.5x` (`0.78%` to `41.76%`) and completely washing out orbital circularization (`MW p = 0.831`) in raw `[Ce/Fe]` cuts. `[Nd/Fe]_calib` is the cleanest heavy s-process indicator (`<= 1.15%` at `>= +0.50` even at `G = 12.5-13.5`).
+3. **The `99.97%` Hot-F-Star Phantom Zirconium Trap & Milky Way TZO Null Result:** Among `3,666` clean extreme `[Zr/Fe]_calib >= +0.85` stars in `gaiadr4.ap_chem`, `3,665/3,666` (`99.97%`) are hot `F/subgiant` stars (`median Teff = 6,247 K`, 5th-percentile `dTeff = -1,358 K`). Zero high-parallax (`plx/err >= 10`) runaway Thorne-Zytkow red supergiants survive; the lone cool luminous giant is outer-disk `132.8 d` semi-regular AGB S-star `DR4 531309036730674688` (`NSVS J0008144+712203`, `3,927 K`, `[Zr/Fe] = +0.93`, `[Ce/Fe] = +0.95`, `plx/err = 5.73`).
+4. **G-De-Biased Bright Barium/CH White-Dwarf Binaries & Direct GALEX Far-UV Hot WD Detections:** Applying `Delta[Ce/Fe]_G = [Ce/Fe]_calib - med(G)` across `50,585` enriched Gaia DR4 two-body orbits (`24,163` clean giants) immediately restores post-AGB wind-RLOF shortening (`743.7 d` vs `1,013.9 d`, `MW p = 3.31e-4`), eccentricity circularization (`0.229` vs `0.270`, `MW p = 0.0251`), and the `0.45-0.85 M_sun` CO white-dwarf mass peak (`55.0%` at `Delta[Ce/Fe]_G >= +0.80`; `100.0%` dark `fr <= 0.05` at `G <= 10.5`). Vetting all `88` bright (`G <= 10.8`) de-biased binaries blindly recovers famous prototypes (`HD 198269`, `HIP 74491` with `GALEX FUV = 19.48`, `CSS 998`, `Lee 114`, `HD 201657`) while uncovering brand-new bright Ba/CH white-dwarf candidates including naked-eye `HR 822 / HD 17325` (`G = 6.46`, `M_2 = 0.470 M_sun`, `GALEX FUV = 18.84`, `M_FUV = +10.45`), dead-circular CO-WD pairs (`DR4 4908565500937173120` `e = 0.013, 0.609 M_sun`; `DR4 5209442837790409600` `e = 0.031, 0.503 M_sun`; `HD 256709` `e = 0.081, 0.619 M_sun`; `DR4 5210580626166619520` `e = 0.109, 0.539 M_sun`), dead-circular halo CEMP-s He-WD binary `AG+02 1859` (`[M/H] = -1.77, e = 0.019, 0.317 M_sun`), post-CE `21.4 d` FUV-WD pair `DR4 3189030745043915776` (`FUV = 20.11`), and ultra-massive `1.21 M_sun` dark-remnant Ba giant `BD+28 1872`.
+
+## Reproduce Verification (Zero External Dependencies)
+
+```bash
+python verify_dr4_ap_chem_ba_wd_bundle.py
+```

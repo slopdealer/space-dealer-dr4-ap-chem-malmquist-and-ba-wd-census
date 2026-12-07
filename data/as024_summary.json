@@ -1,0 +1,74 @@
+{
+  "study_id": "AS-024",
+  "title": "All-Sky Gaia DR4 ap_chem Heavy s-Process Audit and Barium/CH White-Dwarf Binary Census: The 11.16-Million Null-Raw Calibrated Abundance Architecture, the 53.5x Faint-Star Cerium Malmquist Bias, the 99.97% Hot-F-Star Phantom Zirconium Trap, and De-Biased Bright Ba/CH White-Dwarf Binaries",
+  "null_raw_architecture": {
+    "n_elements_audited": 9,
+    "total_null_raw_calib_rows": 11155903,
+    "ce_calib_total": 1474054,
+    "ce_raw_total": 264369,
+    "ce_pct_null_raw": 82.07,
+    "ce_ge_0p50_total": 317454,
+    "ce_ge_0p50_pct_null_raw": 95.78,
+    "zr_pct_null_raw": 91.1,
+    "nd_pct_null_raw": 81.7,
+    "sr_pct_null_raw": 96.15,
+    "flags38_39_bijection_n_checked": 42671,
+    "flags38_39_null_match_pct": 100.0
+  },
+  "malmquist_drift": {
+    "n_unbiased_ce": 15000,
+    "n_unbiased_zr": 15000,
+    "n_unbiased_nd": 14748,
+    "ce_med_bright_g_lt_9p5": -0.217,
+    "ce_med_faint_g_12p5_13p5": 0.426,
+    "ce_total_drift_dex": 0.643,
+    "ce_giant_drift_g7p5_to_g13p5_dex": 0.723,
+    "ce_ge_0p50_pct_bright": 0.78,
+    "ce_ge_0p50_pct_faint": 41.76,
+    "ce_inflation_factor": 53.54,
+    "zr_drift_dex": 0.395,
+    "nd_drift_dex": 0.28,
+    "nd_ge_0p50_pct_faint": 1.15
+  },
+  "phantom_zr_tzo_audit": {
+    "n_extreme_zr_ge_0p85_enriched": 3666,
+    "n_hot_or_non_supergiant": 3665,
+    "pct_non_cool_supergiant": 99.97,
+    "med_teff_rvs_k": 6246.9,
+    "dteff_p05_k": -1358.3,
+    "lone_cool_luminous_s_star": {
+      "source_id": 531309036730674688,
+      "designation": "NSVS J0008144+712203",
+      "vsx_type": "SR",
+      "period_d": 132.8,
+      "teff_rvs_k": 3927.0,
+      "M_G0": -4.58,
+      "zrfe": 0.927,
+      "cefe": 0.945,
+      "rv_kms": -114.5,
+      "plx_over_err": 5.73
+    },
+    "n_high_confidence_tzo_plx_ge_10": 0
+  },
+  "debiased_ba_wd_census": {
+    "n_nss_ap_chem_enriched": 50585,
+    "n_clean_giants": 24163,
+    "n_debiased_g11p5_ba": 162,
+    "n_debiased_g11p5_ctrl": 1847,
+    "period_drop_ba_vs_ctrl_d": [
+      744.0,
+      1014.0
+    ],
+    "period_drop_mw_p": 0.0003305,
+    "ecc_drop_ba_vs_ctrl": [
+      0.229,
+      0.27
+    ],
+    "ecc_drop_mw_p": 0.02509,
+    "strong_g11p5_wd_box_pct": 55.0,
+    "strong_g10p5_dark_fr_pct": 100.0,
+    "n_bright_g10p8_vetted": 88,
+    "n_galex_fuv_hot_wd_detections": 4,
+    "n_showcase_systems": 16
+  }
+}

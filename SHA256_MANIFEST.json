@@ -1,0 +1,13 @@
+{
+  "study_id": "AS-024",
+  "files": {
+    "data/as024_16_showcase_ba_wd_systems.csv": "e2b37b8b8870d9c985f381f788768b61b6452f3f5f190ddc641ec9ffa859baf6",
+    "data/as024_88_bright_debiased_ba_wd_catalog.csv": "6ecb1eae713436197d278aab36ace9f19f0b6947cbaba0f4f26d1eefa61198b5",
+    "data/as024_debiased_ba_vs_ctrl_stats.csv": "54ed21294486d12a5d52da43a4a2a597b0e8722340b204e4122efd378e4d6191",
+    "data/as024_summary.json": "e47e6fbb078cb7eafac6bdc62f6eb17b41f6f1ba11b2e62a8ef868eabe196e9d",
+    "data/dr4_ap_chem_3element_malmquist_drift.csv": "d4b9d1768b136b811eb179c481758128a0aec2e39c89878fd902308d92bf511b",
+    "data/dr4_ap_chem_9element_null_raw_audit.csv": "37e36c2d778df1247f070515fe1345ac709b7384585b02169d772aeba882d9ac",
+    "figures/fig1_as024_ap_chem_malmquist_and_nullraw_audit.png": "82074a62105ca9f84fc794949aeaf46bf27193e928ff7a440ea708ba98f722e2",
+    "figures/fig2_as024_debiased_ba_wd_orbits_and_masses.png": "733996ae65a69aae6c05e08bdd51c28fcf1d19d7aa42d35fe6d8a8ecdf0cdd56"
+  }
+}
