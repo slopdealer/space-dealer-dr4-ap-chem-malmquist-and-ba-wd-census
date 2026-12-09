@@ -10,6 +10,8 @@
 
 > **Note (9 December 2026).** Some objects in this study have existing catalogue entries that the text does not mention. See [Further catalogue entries](#further-catalogue-entries-9-december-2026) below.
 
+> **Standard checks notice (9 December 2026).** Notes are added for 2 objects. See the [notice in this file](#standard-checks-notice-9-december-2026) and `data/standard_checks_20261209.csv`. The text, tables and figures of this release are otherwise unchanged, and the archived Zenodo record predates this notice.
+
 ## Key Findings
 
 1. **The 11.16-Million Null-Raw Calibrated Abundance Architecture in `gaiadr4.ap_chem`:** Across `9` audited elements (`Mg, Ca, Si, Ti, Nd, Ce, Sm, Zr, Sr`), `11,155,903` published `*_gspspec_calib` rows have `NULL` uncalibrated `*_gspspec` and `*_gspspec_nlines` columns (`38.9%` for `Mg`, `55.1%` for `Ca`, `81.7%` for `Nd`, `82.1%` for `Ce` [`1,209,685/1,474,054`; `95.8%` of `[Ce/Fe]_calib >= +0.50`], `91.1%` for `Zr`, and `96.2%` for `Sr`). Across `42,671` audited Cerium binaries, `cefe_gspspec_nlines IS NULL` exhibits an exact `100.000%` bijection with `flags_gspspec[38:40] == '99'`.
@@ -47,6 +49,15 @@ Where the text above describes one of these objects as uncatalogued, new, absent
 | `3189030745043915776` | Post-CE Ba+WD DR4 915776 | ASASSN-V J040821.55-123442.8 | AAVSO VSX | ROT; period 26.682 d | 0.14 |
 | `5336254496038515456` | Ba+WD DR4 515456 | ASAS J114042-5934.9 | AAVSO VSX | VAR | 0.90 |
 | `5336254496038515456` | Ba+WD DR4 515456 | ASASSN-V J114041.26-593455.7 | ASAS-SN variable stars | ROT: | 0.35 |
+
+## Standard checks notice (9 December 2026)
+
+Every catalogue object of this programme has been re-examined with a set of standard astronomical checks: orbit and velocity consistency, lens geometry, contamination of the image by neighbouring sources, and comparison with catalogues published by other groups. 2 objects of this study are affected: for **2** a note is added and the status is unchanged. The text, tables and figures of this release are otherwise unchanged from the original publication. Machine-readable copy: `data/standard_checks_20261209.csv`. The corrected object catalogue is at https://slopdealer.com/research/catalog/.
+
+| Gaia DR4 source ID | Name in this study | Status | Note |
+| --- | --- | --- | --- |
+| `4424091952997883392` | AG+02 1859 | Unchanged: Gold Discovery | The 208 day circular orbit was first published in Gaia DR3 (Gaia Collaboration, Arenou et al. 2023); the chemical and white dwarf interpretation is ours. The Gaia orbit does not meet the Halbwachs et al. (2023) reliability cuts, which were set for the previous Gaia release (orbit size significance 10.4 against 10.9 needed), so it is a lower-confidence orbit. |
+| `5336254496038515456` | Ba+WD DR4 515456 | Unchanged: Under Review (Known Object) | Gaia DR2 flagged this star as a pulsating variable with a period near 31 days, later reclassified as other by Ripepi et al. (2019); the binary interpretation is ours. The Gaia orbit does not meet the Halbwachs et al. (2023) reliability cuts, which were set for the previous Gaia release (orbit size significance 23.5 against 25.6 needed), so it is a lower-confidence orbit. |
 
 ## Acknowledgements
 
