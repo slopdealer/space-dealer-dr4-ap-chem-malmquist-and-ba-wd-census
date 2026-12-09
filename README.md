@@ -6,6 +6,8 @@
 
 > **Literature update (9 December 2026).** Prior designations are credited for 6 catalogued objects. See the [notice at the end of this file](#literature-update-9-december-2026) and `data/prior_identifications_20261209.csv`. The text, tables and figures of this release are otherwise unchanged, and the archived Zenodo record predates this notice.
 
+> **Note (9 December 2026).** Some objects in this study have existing catalogue entries that the text does not mention. See [Further catalogue entries](#further-catalogue-entries-9-december-2026) below.
+
 ## Key Findings
 
 1. **The 11.16-Million Null-Raw Calibrated Abundance Architecture in `gaiadr4.ap_chem`:** Across `9` audited elements (`Mg, Ca, Si, Ti, Nd, Ce, Sm, Zr, Sr`), `11,155,903` published `*_gspspec_calib` rows have `NULL` uncalibrated `*_gspspec` and `*_gspspec_nlines` columns (`38.9%` for `Mg`, `55.1%` for `Ca`, `81.7%` for `Nd`, `82.1%` for `Ce` [`1,209,685/1,474,054`; `95.8%` of `[Ce/Fe]_calib >= +0.50`], `91.1%` for `Zr`, and `96.2%` for `Sr`). Across `42,671` audited Cerium binaries, `cefe_gspspec_nlines IS NULL` exhibits an exact `100.000%` bijection with `flags_gspspec[38:40] == '99'`.
@@ -31,3 +33,15 @@ An error was found in the automated SIMBAD lookup used across this programme: it
 | `4424091952997883392` | AG+02 1859 | AG+02 1859 | spectroscopic binary | 3 | Status unchanged. Named in the original text as AG+02 1859. |
 | `5210580626166619520` | Ba+WD DR4 619520 | CD-75 364 | spectroscopic binary | 2 | Status unchanged. |
 | `3364388551725698048` | Ba+WD DR4 698048 | TYC 1348-887-1 | spectroscopic binary | 1 | Status unchanged. |
+
+## Further catalogue entries (9 December 2026)
+
+The SIMBAD re-check recorded elsewhere in this file searched within 3 arcseconds of the Gaia 2016 position. That radius misses stars with large proper motions, and that re-check did not include the variable-star catalogues. A further check run on the same day found the additional entries below. The check searched SIMBAD at the year-2000 position of each star and matched positions against AAVSO VSX, the ASAS-SN variable star catalogue, the ZTF catalogue of periodic variables (Chen et al. 2020) and the Multiple Star Catalog (Tokovinin 2018).
+
+Where the text above describes one of these objects as uncatalogued, new, absent from VSX or unclassified, this table supersedes that description. The measurements reported in this study are not changed by this section.
+
+| Gaia DR4 source ID | Name used in this study | Existing entry | Catalogue | Listed type | Separation (arcsec) |
+|---|---|---|---|---|---|
+| `3189030745043915776` | Post-CE Ba+WD DR4 915776 | ASASSN-V J040821.55-123442.8 | AAVSO VSX | ROT; period 26.682 d | 0.14 |
+| `5336254496038515456` | Ba+WD DR4 515456 | ASAS J114042-5934.9 | AAVSO VSX | VAR | 0.90 |
+| `5336254496038515456` | Ba+WD DR4 515456 | ASASSN-V J114041.26-593455.7 | ASAS-SN variable stars | ROT: | 0.35 |
