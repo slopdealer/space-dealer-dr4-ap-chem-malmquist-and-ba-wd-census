@@ -1,7 +1,7 @@
 {
   "title": "Gaia DR4 ap_chem audit: calibrated abundances without raw measurements, a faint-star cerium drift, false zirconium-rich F stars, and barium-star binary candidates (AS-024)",
   "upload_type": "dataset",
-  "description": "Open-data reproducibility archive for Space Dealer Astronomy Study AS-024 (Slop Dealer Research Institute, Perth, WA, Australia). Heavy slow neutron-capture (s-process) elements such as Cerium (Ce), Zirconium (Zr), Neodymium (Nd), and Strontium (Sr) are forged inside evolved asymptotic giant branch (AGB) stars and dumped via stellar winds onto binary companions. After the AGB donor dies and collapses into a faint white dwarf, the surviving polluted companion becomes a \"Barium star\" (or metal-poor \"CH / CEMP-s star\") orbiting a dark white-dwarf remnant. With Gaia Data Release 4 releasing gaiadr4.apchem chemical abundances alongside 66-month two-body orbits (gaiadr4.nsstwobodyorbit) and direct dynamical companion masses (gaiadr4.nssmasses), it is tempting to query [Ce/Fe] >= +0.50 or [Zr/Fe] >= +0.85 directly to assemble all-sky Barium-star or Thorne-Zytkow Object (TZO) catalogs. Our live audit reveals why naive queries of gaiadr4.apchem catastrophically fail, and shows how to rescue the true astrophysics beneath them. First, across 9 audited elements, 11,155,903 calibrated gspspeccalib rows have completely empty (NULL) raw gspspec and line-count columns (82.1% of Cerium, 91.1% of Zirconium, 96.2% of Strontium), corresponding with 100.000% exactness to quality flag '99'. Second, as stars get fainter (G = 9 to 13.5) and RVS signal-to-noise drops, weak-line detection Malmquist bias pushes median calibrated [Ce/Fe] upward by +0.643 dex, inflating apparent [Ce/Fe] >= +0.50 rates by 53.5x (0.78% to 41.76%) and drowning out genuine Barium-giant orbital circularization. Third, 99.97% (3,665 /. Full interactive paper and figures: https://slopdealer.com/research/papers/as-024/",
+  "description": "In Gaia DR4's ap_chem table, 11.16 million calibrated abundance values for nine elements have no raw measurement behind them, exactly the rows flagged '99', which is how that flag is documented. Median calibrated [Ce/Fe] rises by 0.64 dex from bright to faint stars, mostly because faint stars have only calibrated values, and 3,665 of 3,666 apparently zirconium-rich stars are hot F stars or subgiants with fitting problems. After correcting cerium for the brightness drift we list bright barium and CH star binary candidates with white-dwarf-mass companions, but 72% rest on cerium values with no raw measurement and the rest on a single line, and their shorter, more circular orbits are only marginally significant. Every barium classification and white dwarf companion here therefore needs an optical spectrum. Version 1.1.0 (2026-12-09) carries the revised title and summary and a table of objects relabelled or annotated after standard checks. It supersedes version 1.0.0. Full paper: https://slopdealer.com/research/papers/as-024/",
   "creators": [
     {
       "name": "Russell, Sean",
@@ -25,5 +25,6 @@
       "relation": "isSupplementTo",
       "scheme": "url"
     }
-  ]
+  ],
+  "publication_date": "2026-12-09"
 }
