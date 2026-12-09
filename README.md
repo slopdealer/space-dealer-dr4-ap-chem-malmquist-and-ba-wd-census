@@ -4,6 +4,8 @@
 **Published:** 2026-12-07  
 **Paper:** https://slopdealer.com/research/papers/as-024/
 
+> **Literature update (9 December 2026).** Prior designations are credited for 6 catalogued objects. See the [notice at the end of this file](#literature-update-9-december-2026) and `data/prior_identifications_20261209.csv`. The text, tables and figures of this release are otherwise unchanged, and the archived Zenodo record predates this notice.
+
 ## Key Findings
 
 1. **The 11.16-Million Null-Raw Calibrated Abundance Architecture in `gaiadr4.ap_chem`:** Across `9` audited elements (`Mg, Ca, Si, Ti, Nd, Ce, Sm, Zr, Sr`), `11,155,903` published `*_gspspec_calib` rows have `NULL` uncalibrated `*_gspspec` and `*_gspspec_nlines` columns (`38.9%` for `Mg`, `55.1%` for `Ca`, `81.7%` for `Nd`, `82.1%` for `Ce` [`1,209,685/1,474,054`; `95.8%` of `[Ce/Fe]_calib >= +0.50`], `91.1%` for `Zr`, and `96.2%` for `Sr`). Across `42,671` audited Cerium binaries, `cefe_gspspec_nlines IS NULL` exhibits an exact `100.000%` bijection with `flags_gspspec[38:40] == '99'`.
@@ -16,3 +18,16 @@
 ```bash
 python verify_dr4_ap_chem_ba_wd_bundle.py
 ```
+
+## Literature update (9 December 2026)
+
+An error was found in the automated SIMBAD lookup used across this programme: it could miss existing identifications. Every catalogue object from this study has now been re-checked against SIMBAD within 3 arcseconds. Of the 6 objects with a specific SIMBAD type or at least five references: **6** are catalogued objects for which this study reports a property not listed in SIMBAD; their status is unchanged and the prior designation is credited below. The text, tables and figures of this release are otherwise unchanged from the original publication. Machine-readable copy: `data/prior_identifications_20261209.csv`. The corrected object catalogue is at https://slopdealer.com/research/catalog/.
+
+| Gaia DR4 source ID | Name in this study | SIMBAD identifier | SIMBAD type | References | Status and note |
+| --- | --- | --- | --- | --- | --- |
+| `4753383522169512448` | HR 822 (HD 17325) | HD 17325 | star | 17 | Status unchanged. Named in the original text as HIP 12855. |
+| `4908565500937173120` | Ba+WD DR4 173120 | CD-56 195 | spectroscopic binary | 7 | Status unchanged. |
+| `5209442837790409600` | Ba+WD DR4 409600 | TYC 9399-1640-1 | spectroscopic binary | 6 | Status unchanged. |
+| `4424091952997883392` | AG+02 1859 | AG+02 1859 | spectroscopic binary | 3 | Status unchanged. Named in the original text as AG+02 1859. |
+| `5210580626166619520` | Ba+WD DR4 619520 | CD-75 364 | spectroscopic binary | 2 | Status unchanged. |
+| `3364388551725698048` | Ba+WD DR4 698048 | TYC 1348-887-1 | spectroscopic binary | 1 | Status unchanged. |
